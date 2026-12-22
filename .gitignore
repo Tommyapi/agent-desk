@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+shots/
+*.log
+token.txt
+password.dpapi
+*.rdp
+desk.json
